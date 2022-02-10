@@ -1,4 +1,4 @@
-## Bit BLE UUID's
+## UUID's
 * Service:
   * name: `Bit Service (2-6 random symbols)`
   * uuid: `29d9d932-8a5f-11ec-a8a3-0242ac120002`
